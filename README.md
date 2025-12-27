@@ -1,4 +1,4 @@
-# 🧮 Cyber Neon Calculator
+# Simp Calculator
 
 A sleek, cyber-themed calculator built using **HTML, CSS, and JavaScript** as part of **The Odin Project** curriculum.
 This project focuses on core JavaScript logic, clean UI design, and interactive user experience.
